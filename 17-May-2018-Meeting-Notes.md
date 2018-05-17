@@ -22,6 +22,48 @@
 
 # New Automation
 
+* Use the ClaimInit tool to generate Xactimate project files
+   * Eliminate double entry of data
+   * Streamlines workflow (Lisa can establish the ECF, and the Xactimate shell project is added to the Xactimate cloud for one of the adjusters to pull down and use.
+   * Eric will need to investigate the Xactimate API options and see what is possible.
+   * Note: The desktop app for this is pricey, so being able to do it with the Web UI or without any Xactimate tools would be best.
+   * The following data items seem to be required in order to create an Xactimate project file:
+      * Date Contacted
+      * Date Inspected
+      * Date Received
+      * Date of Loss
+      * Claim Number
+      * Insured Address
+      * Policy Number
+      * Price List
+      * Type of Loss
+
+* Somehow be able to generate documents that are currently sourced out of Xactimate data into the ECF on demand
+   * May require Xactimate APIs to do this if we need to query information from there
+   * Could also mean that we get all the data for these items and generate the documents without Xactimate
+      * This would mean that we could re-read ECF data into ClaimInit so that the reports can be generated on demand
+      * This data may be needed in order to do a meaningful creation of an Xactimate project anyway (see above)
+
+# System Improvements
+
+* Is there a need to upgrade to Windows 10?  ==> No I would not recommend that at this time
+* Migration from OneDrive to Google Drive for the ECF records
+   * OneDrive is been troublesome for them especially with ECFs that are edited frequently or that change status
+   * OneDrive is fine for the files that they do not share with others (internal records, receipt images etc.)
+   * At this time only the ECF would shift.
+* Increased Storage Capacity Needed
+   * Laptops have 215Gb right now and it is mostly used up
+   * ECFs are big especially when they have a lot of pictures
+   * Options:
+      * New hard drives
+      * New equipment (Laptop for Joel, PC with lots of storage for Lisa)
+         * PC would double as an internal fileserver and could replace the external drive they use now
+         * PC could also be the place where ECFs get backed up by Carbonite
+      * Use the OneDrive/GoogleDrive tools a little differently than they do now.
+         * The tools do not require you to sync all files to each computer
+         * The tools have web interfaces for accessing files that are not on your computer
+         * 
+
 # General Notes
 
-* Joel's desire here is to 
+* Joel's desire here is to get some business infrastructure things in place in order to be able to hire an employee later in the summer or in the fall
