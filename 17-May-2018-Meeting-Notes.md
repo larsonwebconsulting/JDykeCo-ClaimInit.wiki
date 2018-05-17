@@ -83,3 +83,11 @@
 # General Notes
 
 * Joel's desire here is to get some business infrastructure things in place in order to be able to hire an employee later in the summer or in the fall
+
+# Prioroties
+
+1. Get the OneDrive -> Google drive transition done in order to enable better sharing and collaboration through better document editing
+2. Folder name changes and Notepad Document established using existing generation of ClaimInit
+3. Resolve space constraint issues through updates on how OneDrive/Google Drive is used or via additional hardware
+4. Scope out and plan hardware updates to improve their systems and to prepare for new employees
+5. ClaimInit 2.0 with improved interface, centralized calendar that does not require employees to log in as Joel/Lisa and new potential for new automation possibilities
