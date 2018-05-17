@@ -24,7 +24,7 @@
 
 * Use the ClaimInit tool to generate Xactimate project files
    * Eliminate double entry of data
-   * Streamlines workflow (Lisa can establish the ECF, and the Xactimate shell project is added to the Xactimate cloud for one of the adjusters to pull down and use.
+   * Streamlines workflow (Lisa can establish the ECF, and the Xactimate shell project is added to the "Xactimate cloud" for one of the adjusters to pull down and use.
    * Eric will need to investigate the Xactimate API options and see what is possible.
    * Note: The desktop app for this is pricey, so being able to do it with the Web UI or without any Xactimate tools would be best.
    * The following data items seem to be required in order to create an Xactimate project file:
@@ -62,7 +62,23 @@
       * Use the OneDrive/GoogleDrive tools a little differently than they do now.
          * The tools do not require you to sync all files to each computer
          * The tools have web interfaces for accessing files that are not on your computer
-         * 
+         * So if Joel stops syncing the 'Recently Closed' folder then that could free up quite a bit of space on his laptop
+         * If he needs to re-open a claim file then he can use the web interface to re-locate the ECF from the 'Recently Closed" folder to the 'Claim Files' folder and then wait for it to sync down to his laptop.
+         * This should not take too much time
+* Automatic Local Backups
+   * They use Carbonite now, and that works ok (with a few oddities caused by cutting and pasting folders)
+   * Desire a "copy of the business" that is more local and easy to restore to a new PC should that be needed
+   * Basically a disaster recovery alternative to what Carbonite provides.
+* Virus scanning
+   * They had an issue recently with expired Norton software
+   * Lisa was up-sold on a device called "Norton Core Titanium Gold"
+   * What is this and is it worth the $200 price tag?
+
+# Website Updates
+
+* Add pictures of Jon and Lisa ==> Eric needs pics and will add them
+* Remove The Main Street America Group and MMG Insurance
+* Add Acadia Insurance
 
 # General Notes
 
