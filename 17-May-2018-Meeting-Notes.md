@@ -19,6 +19,7 @@
        Claim for Damage at 1396 River Rd., Vermont Mutual Claim No. H0008334
    * Need to find out where the comment in the last line will come from
    * Eventually this would be a "mail merge" type document where they can control the template and the tool will fill it in
+   * There is also a desire to be able to insert static date/time stamps into this to make documenting conversations and interactions easier.
 
 # New Automation
 
