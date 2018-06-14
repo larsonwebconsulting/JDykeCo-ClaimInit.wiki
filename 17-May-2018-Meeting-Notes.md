@@ -85,7 +85,7 @@
 
 * Joel's desire here is to get some business infrastructure things in place in order to be able to hire an employee later in the summer or in the fall
 
-# Prioroties
+# Priorities
 
 1. Get the OneDrive -> Google drive transition done in order to enable better sharing and collaboration through better document editing
 2. Folder name changes and Notepad Document established using existing generation of ClaimInit
